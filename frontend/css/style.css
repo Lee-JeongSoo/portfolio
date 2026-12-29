@@ -385,6 +385,13 @@ code {
   margin-bottom: 36px;
 }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+.hero-tags { display: flex; flex-direction: column; gap: 10px; max-width: 640px; }
+.hero-tags .chips li { font-size: 15px; padding: 6px 14px; }
+.chips.chips-cert li {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border, rgba(127,127,127,.35));
+}
 .hero-social { display: flex; gap: 24px; }
 .hero-social a {
   font-size: 15px;
