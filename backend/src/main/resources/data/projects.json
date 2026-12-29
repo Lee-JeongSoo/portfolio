@@ -41,6 +41,33 @@
     "demoUrl": null
   },
   {
+    "title": "VM 작업 승인 자동화",
+    "subtitle": "Jira · Slack · Proxmox 연동 사이드 프로젝트",
+    "period": "2026.11 (2주)",
+    "teamSize": "1명 (개인)",
+    "role": "설계 / 개발",
+    "summary": "Jira로 들어오는 VM 삭제·스냅샷 요청을 AI가 해석하고, 담당자가 Slack에서 승인하면 Proxmox 작업을 실행하는 자동화 파이프라인",
+    "highlights": [
+      "Jira 티켓 생성 시 Claude API로 작업 종류와 대상 VM 추출",
+      "실행 전 Proxmox API로 실제 VM ID·상태·노드를 먼저 조회해 Slack 승인 메시지에 표시",
+      "Slack Yes/No 승인 후에만 작업 실행, 해석이 불확실하면 수동 확인 알림만 전송",
+      "작업 전후 상태를 증적으로 Jira 티켓에 남기고 해결 처리"
+    ],
+    "techStack": [
+      "Python",
+      "Claude API",
+      "Slack",
+      "Jira",
+      "Proxmox"
+    ],
+    "images": [],
+    "tracks": [
+      "infra"
+    ],
+    "githubUrl": null,
+    "demoUrl": null
+  },
+  {
     "title": "척척약사",
     "subtitle": "사진 촬영 기반 알약 식별 서비스",
     "period": "2023.03 ~ 2023.12",

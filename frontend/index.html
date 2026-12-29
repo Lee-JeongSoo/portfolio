@@ -115,7 +115,7 @@
           </article>
           <article class="skill-card reveal">
             <h3>가상화 · 컨테이너</h3>
-            <ul class="chips"><li>VMware ESXi / vSphere</li><li>Proxmox VE</li><li>Docker</li></ul>
+            <ul class="chips"><li>VMware ESXi / vSphere</li><li>Proxmox VE</li><li>Docker</li><li>Kubernetes (Rancher)</li><li>Helm</li></ul>
           </article>
           <article class="skill-card reveal">
             <h3>자동화</h3>
@@ -123,7 +123,7 @@
           </article>
           <article class="skill-card reveal">
             <h3>모니터링 · 보안</h3>
-            <ul class="chips"><li>Zabbix</li><li>Teleport</li><li>Wazuh</li></ul>
+            <ul class="chips"><li>Zabbix</li><li>Teleport</li><li>Wazuh</li><li>PagerDuty</li></ul>
           </article>
           <article class="skill-card reveal">
             <h3>H/W</h3>
@@ -131,7 +131,7 @@
           </article>
           <article class="skill-card reveal">
             <h3>DB</h3>
-            <ul class="chips"><li>MySQL</li></ul>
+            <ul class="chips"><li>MySQL</li><li>PostgreSQL</li></ul>
           </article>
           <article class="skill-card reveal">
             <h3>개발</h3>
@@ -160,11 +160,15 @@
           <ul class="job-list">
             <li>레거시 환경 기반 약 800대 VM과 약 150대 BM 서버 운영 및 정기 점검</li>
             <li>CentOS 7 EOS 대응 — 서버 160여 대 Rocky Linux 9.6 전환</li>
-            <li>VMware ESXi 호스트 50여 대 및 Proxmox VE 호스트 업그레이드</li>
-            <li>Zabbix 기반 모니터링 구축 및 Trigger 설계</li>
-            <li>Ansible 기반 모니터링·접근통제·보안 에이전트 배포 자동화 (서버 900여 대)</li>
+            <li>VMware ESXi 호스트 54대(DR 18 · PRD 36, 8.0U3i → 8.0U3k) 및 Proxmox VE 8 → 9 업그레이드</li>
+            <li>Zabbix 기반 모니터링 구축 및 Trigger 설계, PagerDuty 기반 24시간 On-call 장애 대응</li>
+            <li>Ansible 기반 모니터링·접근통제·보안 에이전트 배포 자동화 (Zabbix·Teleport·Wazuh 962대, DCIM 173대)</li>
+            <li>보안 취약점 대응 전 과정 수행 — Wazuh 대상 목록을 OS별 공식 문서로 검증해 실제 영향 서버 선별 → 작업계획 수립 → 서비스 담당자·타 파트 인프라팀·스토리지/VM 솔루션 업체 협업 → nginx·kernel 업그레이드 조치</li>
+            <li>서버 전수조사 — 자산관리 시스템 등록 약 5,000대 중 active 약 3,800대 대상, BOM type별 H/W 스펙 기준 및 BIOS setting SOP 수립</li>
             <li>사내 자산관리 Agent 신규 버전(Go) 적용 — 소스코드 리뷰, 배포 SOP·Ansible Playbook 작성</li>
-            <li>서버 이전 작업 수행 및 장애 대응</li>
+            <li>팀 자산관리 페이지 개발 — 4곳에 흩어진 서버 자산 정보를 Spring Boot · PostgreSQL로 통합 조회</li>
+            <li>Rancher 기반 Kubernetes 테스트 클러스터 구성, Helm으로 Zabbix PHP 취약점 업그레이드 배포</li>
+            <li>서버 이전 작업(BM 21대 · VM 80대) 수행 및 장애 대응</li>
             <li>iDRAC / IPMI 기반 BIOS 설정 및 H/W 관리</li>
           </ul>
         </article>
@@ -213,6 +217,18 @@
               <div class="is-result"><dt>결과</dt><dd>대상 VM·중단 시간·작업 순서를 작업계획서로 정리해 일정 조율, <strong>업그레이드 완료</strong></dd></div>
             </dl>
           </article>
+          <article class="case reveal">
+            <header class="case-head">
+              <span class="case-no">Case 04</span>
+              <h3>보안 취약점 대상 검증과 조치</h3>
+            </header>
+            <dl class="case-body">
+              <div><dt>문제</dt><dd>보안팀이 Wazuh 경고값을 기준으로 취약점 대상 서버 목록을 전달</dd></div>
+              <div><dt>제약</dt><dd>경고값만으로 조치하면 해당되지 않는 서버까지 작업하거나 실제 대상이 빠질 수 있음. 조치에는 여러 팀과 외부 업체의 협조가 필요</dd></div>
+              <div><dt>판단</dt><dd>OS별 공식 문서로 영향받는 버전·조건을 확인해 실제 대상 선별 → 작업계획 수립 → 서비스 담당자·타 파트 인프라팀·스토리지 협력업체·VM 솔루션 업체에 협업 요청</dd></div>
+              <div class="is-result"><dt>결과</dt><dd>nginx·kernel 업그레이드, Rancher K8s 위 Zabbix PHP 업그레이드까지 <strong>취약점 대응 전 과정 수행</strong></dd></div>
+            </dl>
+          </article>
         </div>
       </div>
     </section>
@@ -220,7 +236,7 @@
     <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="container">
-        <h2 class="section-title reveal"><span class="num">05</span>프로젝트 <small>학부</small></h2>
+        <h2 class="section-title reveal"><span class="num">05</span>프로젝트 <small>개인 · 학부</small></h2>
         <p class="section-lead reveal">
           프로젝트 목록은 이 사이트의 API(<code>GET /api/projects</code>)에서 불러옵니다.
         </p>
