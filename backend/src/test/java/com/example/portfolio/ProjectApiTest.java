@@ -22,20 +22,21 @@ class ProjectApiTest {
     void listsAllSeededProjectsInJsonOrder() throws Exception {
         mvc.perform(get("/api/projects"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$", hasSize(5)))
+                .andExpect(jsonPath("$", hasSize(6)))
                 .andExpect(jsonPath("$[0].title", is("Portfolio")))
-                .andExpect(jsonPath("$[1].title", is("척척약사")))
-                .andExpect(jsonPath("$[1].highlights", hasSize(4)))
-                .andExpect(jsonPath("$[1].images[0].src", is("images/projects/pill-ui.webp")))
-                .andExpect(jsonPath("$[1].images[1].caption", is("시스템 구성도")))
-                .andExpect(jsonPath("$[4].title", is("펀칭")));
+                .andExpect(jsonPath("$[1].title", is("VM 작업 승인 자동화")))
+                .andExpect(jsonPath("$[2].title", is("척척약사")))
+                .andExpect(jsonPath("$[2].highlights", hasSize(4)))
+                .andExpect(jsonPath("$[2].images[0].src", is("images/projects/pill-ui.webp")))
+                .andExpect(jsonPath("$[2].images[1].caption", is("시스템 구성도")))
+                .andExpect(jsonPath("$[5].title", is("펀칭")));
     }
 
     @Test
     void filtersByTrack() throws Exception {
         mvc.perform(get("/api/projects").param("track", "infra"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$", hasSize(4)))
+                .andExpect(jsonPath("$", hasSize(5)))
                 .andExpect(jsonPath("$[*].title", not(hasItem("Portfolio"))));
 
         mvc.perform(get("/api/projects").param("track", "BACKEND"))
@@ -62,7 +63,7 @@ class ProjectApiTest {
 
     @Test
     void returnsProjectById() throws Exception {
-        mvc.perform(get("/api/projects/2"))
+        mvc.perform(get("/api/projects/3"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.subtitle", is("사진 촬영 기반 알약 식별 서비스")));
     }
