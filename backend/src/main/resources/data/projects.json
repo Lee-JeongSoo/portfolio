@@ -44,9 +44,9 @@
   },
   {
     "title": "VM 작업 승인 자동화",
-    "subtitle": "Jira · Slack · Proxmox 연동 사이드 프로젝트",
+    "subtitle": "Jira · Slack · Proxmox 연동 사내 운영 자동화",
     "period": "2026.11 (2주)",
-    "teamSize": "1명 (개인)",
+    "teamSize": "1명",
     "role": "설계 / 개발",
     "summary": "Jira로 들어오는 VM 삭제·스냅샷 요청을 AI가 해석하고, 담당자가 Slack에서 승인하면 Proxmox 작업을 실행하는 자동화 파이프라인",
     "highlights": [
