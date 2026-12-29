@@ -22,7 +22,9 @@
       "H2",
       "JavaScript",
       "Docker",
-      "GitHub Actions"
+      "GitHub Actions",
+      "REST API",
+      "CI/CD"
     ],
     "images": [
       {
@@ -56,9 +58,12 @@
     "techStack": [
       "Python",
       "Claude API",
+      "LLM",
       "Slack",
       "Jira",
-      "Proxmox"
+      "Proxmox",
+      "자동화",
+      "AI"
     ],
     "images": [],
     "tracks": [
@@ -83,10 +88,13 @@
     "techStack": [
       "Python",
       "Kotlin",
+      "Android",
       "Spring Boot",
-      "AWS EC2",
+      "AWS",
       "Google Cloud",
-      "MySQL"
+      "MySQL",
+      "AI",
+      "서버 구축"
     ],
     "images": [
       {
@@ -125,7 +133,9 @@
       "Python",
       "FastAPI",
       "Llama3",
-      "LM Studio"
+      "LM Studio",
+      "LLM",
+      "AI"
     ],
     "images": [
       {
@@ -154,8 +164,10 @@
     ],
     "techStack": [
       "Kotlin",
+      "Android",
       "Python",
-      "SmartThings API"
+      "SmartThings API",
+      "IoT"
     ],
     "images": [
       {
@@ -184,10 +196,12 @@
     ],
     "techStack": [
       "Kotlin",
+      "Android",
       "Python",
       "Firebase",
       "AWS",
-      "MariaDB"
+      "MariaDB",
+      "서버 구축"
     ],
     "images": [
       {
